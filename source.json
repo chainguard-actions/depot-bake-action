@@ -4,8 +4,13 @@
   "version": "v1.12.1",
   "commit_sha": "2ae2529115bba41de62b77b345de48d57eca7564",
   "url": "https://github.com/depot/bake-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/depot/bake-action/v1.12.1/sha256-cea1d66e7fa14895816a843b28626fc3084d8a520a7abc59758d6be0f8c1f29d.tar.gz",
+    "sha256": "cea1d66e7fa14895816a843b28626fc3084d8a520a7abc59758d6be0f8c1f29d",
+    "size_bytes": 940619
+  }
 }
